@@ -1,5 +1,9 @@
 # Resident Evil 4 – Zeebo English Translation
 
+<p align="center">
+  <img src="zeebo.png" width="100%">
+</p>
+
 An unofficial English translation patch for the Zeebo version of Resident Evil 4.
 
 This project adapts the existing English translation by **KiddRwxSsj** for the Zeebo version of the game.
