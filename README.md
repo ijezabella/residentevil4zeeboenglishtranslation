@@ -52,16 +52,16 @@ Some text may remain in Portuguese, particularly text embedded directly into gra
 ## Screenshots
 
 ### 01
-![Screenshot 01](01.jpg)
+![Screenshot 01](01.png)
 
 ### 02
-![Screenshot 02](02.jpg)
+![Screenshot 02](02.png)
 
 ### 03
-![Screenshot 03](03.jpg)
+![Screenshot 03](03.png)
 
 ### 04
-![Screenshot 04](04.jpg)
+![Screenshot 04](04.png)
 
 ## Credits
 
