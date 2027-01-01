@@ -32,7 +32,7 @@ Some text may remain in Portuguese, particularly text embedded directly into gra
 6. Run these commands:
 
 ```powershell
-..\YOUR_XDELTA3_EXE_FILENAME.exe -d -s common.h2z common.h2z.xdelta common_english.h2z
+.\YOUR_XDELTA3_EXE_FILENAME.exe -d -s common.h2z common.h2z.xdelta common_english.h2z
 
 .\YOUR_XDELTA3_EXE_FILENAME.exe -d -s 3d_base.h2z 3d_base.h2z.xdelta 3d_base_english.h2z
 ```
