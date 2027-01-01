@@ -49,6 +49,20 @@ Some text may remain in Portuguese, particularly text embedded directly into gra
 
 **Important:** These patches require the exact original archive versions used to create them.
 
+## Screenshots
+
+### 01
+![Screenshot 01](01.jpg)
+
+### 02
+![Screenshot 02](02.jpg)
+
+### 03
+![Screenshot 03](03.jpg)
+
+### 04
+![Screenshot 04](04.jpg)
+
 ## Credits
 
 - Original translation project: [KiddRwxSsj – biohazard4ze-3ds](https://github.com/KiddRwxSsj/biohazard4ze-3ds)
