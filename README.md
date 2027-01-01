@@ -66,7 +66,7 @@ Some text may remain in Portuguese, particularly text embedded directly into gra
 ## Credits
 
 - Original translation project: [KiddRwxSsj – biohazard4ze-3ds](https://github.com/KiddRwxSsj/biohazard4ze-3ds)
-- Zeebo adaptation, patch creation and testing: [Your GitHub username]
+- Zeebo adaptation, patch creation and testing: [iJezabella]
 
 Permission to distribute the adapted translation was obtained from the original project designer.
 
