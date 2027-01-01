@@ -23,7 +23,7 @@ Some text may remain in Portuguese, particularly text embedded directly into gra
 ### Requirements
 
 - Original Resident Evil 4 Zeebo game files.
-- ZeebX emulator.
+- ZeebX emulator or similar (may work other ways, it is untested on anything other than ZeebX though)
 - xdelta3 patching utility.
 
 ### Instructions
